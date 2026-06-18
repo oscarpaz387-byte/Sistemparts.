@@ -1,0 +1,286 @@
+/* Estilos para la sección Papelería */
+main{
+  max-width:100%;
+  padding:0 12px;
+}
+
+section.papeleria-section{
+  width:100%;
+}
+
+.papeleria-sidebar{
+  min-width:280px;
+  width:280px;
+  background:rgba(26, 26, 26, 0.95);
+  padding:24px;
+  border-radius:12px;
+  margin:20px;
+  height:fit-content;
+  position:sticky;
+  top:80px;
+}
+
+.papeleria-sidebar h3{
+  color:#fff;
+  margin:0 0 16px;
+  font-size:1.2rem;
+  border-bottom:2px solid #3399ff;
+  padding-bottom:12px;
+}
+
+.papeleria-sidebar ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.papeleria-sidebar ul li{
+  margin:0;
+}
+
+.papeleria-sidebar ul li a{
+  display:block;
+  color:#ccc;
+  padding:12px 16px;
+  text-decoration:none;
+  border-radius:6px;
+  transition:all 0.3s ease;
+  margin-bottom:6px;
+}
+
+.papeleria-sidebar ul li a:hover{
+  background:#3399ff;
+  color:#fff;
+}
+
+.papeleria-content{
+  flex:1;
+  padding:20px;
+  min-width:0;
+}
+
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:24px;
+  align-items:start;
+}
+
+.products-grid.product-view:not(.active),
+.category-section.product-view:not(.active){
+  display:none;
+}
+
+.category-section{
+  background:transparent;
+  box-shadow:none;
+  border-radius:0;
+  grid-column:1;
+  margin:34px 0 0;
+  padding:0;
+}
+
+.category-section h2{
+  margin:0 0 18px;
+}
+
+.papeleria-sidebar .category-link.active{
+  background-color:#3399ff;
+  color:#fff;
+}
+
+.papeleria-content > .products-grid{
+  grid-column:1;
+}
+
+.product-card{
+  background:#fff;
+  border:1px solid #e0e0e0;
+  border-radius:8px;
+  padding:18px;
+  text-align:center;
+  box-shadow:0 4px 14px rgba(0,0,0,0.08);
+}
+.product-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:4px;
+}
+.product-card h4{
+  margin:14px 0 8px;
+  font-size:1.08rem;
+  line-height:1.35;
+}
+.product-card .price{
+  color:#222;
+  font-weight:600;
+  margin-bottom:10px;
+  font-size:1.05rem;
+}
+.product-card .add-to-cart{
+  background:#007bff;
+  color:#fff;
+  border:none;
+  width:100%;
+  padding:10px 14px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.product-card .add-to-cart:hover{opacity:0.95}
+/* Estilos para el carrusel de productos */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-images {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-images img {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 10;
+}
+
+.carousel-btn.prev-btn {
+  left: 10px;
+}
+
+.carousel-btn.next-btn {
+  right: 10px;
+}
+.cart{
+  margin-top:18px;
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  background:#fafafa;
+}
+.cart-title{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin:0 0 10px;
+}
+.cart-icon{
+  width:34px;
+  height:34px;
+  object-fit:cover;
+  border-radius:6px;
+  flex:0 0 auto;
+}
+.cart ul{list-style:none;padding:0;margin:0 0 8px}
+.cart li{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px dashed #eee}
+.cart .remove-btn{background:transparent;border:none;color:#d00;cursor:pointer}
+.cart-total{font-weight:700;margin-bottom:8px}
+.whatsapp-btn{
+  background:#25D366;
+  color:#fff;
+  border:none;
+  width:100%;
+  padding:10px 14px;
+  border-radius:6px;
+  cursor:pointer;
+}
+.delivery-note{
+  margin:6px 0 0;
+  color:#666;
+  font-size:0.82rem;
+  line-height:1.3;
+  text-align:center;
+}
+
+.nequi-payment{
+  margin-top:10px;
+  padding-top:10px;
+  border-top:1px solid #e6e6e6;
+}
+
+.nequi-payment p{
+  margin:0 0 6px;
+  color:#666;
+  font-size:0.82rem;
+  font-weight:400;
+  line-height:1.3;
+}
+
+.nequi-images{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:8px;
+}
+
+.nequi-logo{
+  display:block;
+  width:88px;
+  height:88px;
+  object-fit:contain;
+  border:1px solid #eee;
+  border-radius:6px;
+  background:#fff;
+}
+
+.nequi-qr{
+  display:block;
+  width:100%;
+  max-width:350px;
+  height:auto;
+  margin:0 auto;
+  object-fit:contain;
+  border:1px solid #eee;
+  border-radius:6px;
+  background:#fff;
+}
+
+@media(min-width:900px){
+  .papeleria-content{display:grid;grid-template-columns:minmax(0, 1fr) 260px;gap:22px}
+  .cart{position:static;grid-column:2;grid-row:1 / span 2;margin-top:0}
+}
+
+@media(max-width:1199px){
+  .products-grid{grid-template-columns:repeat(2, minmax(0, 1fr))}
+}
+
+@media(max-width:768px){
+  section.papeleria-section{
+    display:block;
+    padding:0;
+  }
+  .papeleria-sidebar{
+    min-width:100%;
+    width:100%;
+    margin:0;
+    position:relative;
+    top:auto;
+    border-radius:0;
+  }
+  .papeleria-content{
+    padding:0;
+    display:block;
+  }
+  .products-grid{
+    grid-template-columns:1fr;
+    padding:0 12px;
+    margin-top:20px;
+  }
+  .category-section{
+    margin-top:28px;
+    padding:0 12px;
+  }
+}
